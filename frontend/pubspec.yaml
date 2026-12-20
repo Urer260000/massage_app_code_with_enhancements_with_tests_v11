@@ -10,7 +10,7 @@ dependencies:
   flutter:
     sdk: flutter
   flutter_secure_storage: ^11.2.0
-  http: ^1.2.2
+  http: ^1.7.0
   intl: ^0.20.3
 
 dev_dependencies:
